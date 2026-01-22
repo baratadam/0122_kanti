@@ -1,0 +1,27 @@
+{
+  "name": "0122_kanti",
+  "version": "1.0.0",
+  "app": "app.js",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/baratadam/0122_kanti.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/baratadam/0122_kanti/issues"
+  },
+  "homepage": "https://github.com/baratadam/0122_kanti#readme",
+  "dependencies": {
+    "better-sqlite3": "^12.6.2",
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}
